@@ -29,6 +29,6 @@ accuracy = accuracy_score(y_test, y_pred)
 # Print the accuracy
 print ('Accuracy: ', accuracy*100)
 
-f1 = f1_score(y_test, y_pred, average='macro')¶
+f1 = f1_score(y_test, y_pred, average='macro')
 print ('F1 score: ', f1)
 
